@@ -1,0 +1,20 @@
+<div class="p-3 rounded border flex justify-between items-center"
+  [class.bg-green-50]="task().completed">
+  <div>
+    <span class="font-medium" [class.line-through]="task().completed">{{ task().title }}</span>
+    <span class="ml-2 badge"
+      [class.badge-high]="task().priority === 'high'"
+      [class.badge-medium]="task().priority === 'medium'"
+      [class.badge-low]="task().priority === 'low'">
+      {{ task().priority }}
+    </span>
+  </div>
+  <div class="flex gap-2">
+    <button class="btn text-sm px-2 py-1" (click)="toggled.emit(task().id)">
+      {{ task().completed ? 'Undo' : 'Done' }}
+    </button>
+    <button class="btn btn-danger text-sm px-2 py-1" (click)="deleted.emit(task().id)">
+      Delete
+    </button>
+  </div>
+</div>
