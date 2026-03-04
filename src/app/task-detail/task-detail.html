@@ -15,7 +15,11 @@
         <span class="text-sm text-gray-500">{{ task.completed ? 'Completed' : 'Pending' }}</span>
       </div>
 
-      <a routerLink="/" class="text-blue-600 hover:underline">← Back to list</a>
+      <div class="flex gap-2">
+        <a routerLink="/" class="text-blue-600 hover:underline">← Back to list</a>
+        <a [routerLink]="['/task', task.id, 'edit']" class="btn text-sm">Edit</a>
+        <button class="btn btn-danger text-sm" (click)="deleteTask()">Delete</button>
+      </div>
     </div>
   } @else {
     <p class="text-gray-500">Task not found.</p>
