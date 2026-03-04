@@ -1,59 +1,44 @@
-# TaskManager
+# Task Manager — Angular Workshop
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.0.
+A step-by-step Angular 21 workshop application. Each `block-*` branch adds a new concept.
 
-## Development server
+## Prerequisites
 
-To start a local development server, run:
+- Node.js 22+
+- npm 10+
+- Angular CLI 21+ (`npm i -g @angular/cli@21`)
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Setup
 
 ```bash
-ng generate component component-name
+git clone <repo-url>
+cd task-manager
+npm install
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Running
+
+Start both the Angular dev server and the JSON API server:
 
 ```bash
-ng generate --help
+npm run start:all
 ```
 
-## Building
+- App: http://localhost:4200
+- API: http://localhost:3001/tasks
 
-To build the project run:
+## Workshop Branches
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+| Branch | Topic |
+|--------|-------|
+| `main` | Starter project |
+| `block-03-component` | First component with routing |
+| `block-04-signals` | Signals and data binding |
+| `block-05-child` | Child components with input/output |
+| `block-06-template` | Control flow directives |
+| `block-07-services` | Services and dependency injection |
+| `block-08-routing` | Routing with component input binding |
+| `block-09-http` | HTTP client with resource API |
+| `block-10-forms` | Signal forms with validation |
+| `block-11-crud` | Complete CRUD operations |
+| `block-12-pipes` | Pipes and interceptors |

@@ -1,0 +1,68 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Set up project structure",
+      "description": "Initialize Angular project with routing and SCSS",
+      "completed": true,
+      "priority": "high",
+      "createdAt": "2025-01-15T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Design task list UI",
+      "description": "Create responsive layout for displaying tasks",
+      "completed": false,
+      "priority": "high",
+      "createdAt": "2025-01-16T09:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Add form validation",
+      "description": "Implement client-side validation for task forms",
+      "completed": false,
+      "priority": "medium",
+      "createdAt": "2025-01-17T14:30:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Write unit tests",
+      "description": "Add tests for task service and components",
+      "completed": false,
+      "priority": "medium",
+      "createdAt": "2025-01-18T11:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Update README",
+      "description": "Document setup instructions and API endpoints",
+      "completed": true,
+      "priority": "low",
+      "createdAt": "2025-01-19T08:00:00Z"
+    },
+    {
+      "id": 6,
+      "title": "Configure CI pipeline",
+      "description": "Set up automated builds and test runs",
+      "completed": false,
+      "priority": "high",
+      "createdAt": "2025-01-20T16:00:00Z"
+    },
+    {
+      "id": 7,
+      "title": "Add dark mode support",
+      "description": "Implement theme switching with Tailwind dark mode",
+      "completed": false,
+      "priority": "low",
+      "createdAt": "2025-01-21T13:00:00Z"
+    },
+    {
+      "id": 8,
+      "title": "Optimize bundle size",
+      "description": "Analyze and reduce production bundle size",
+      "completed": false,
+      "priority": "medium",
+      "createdAt": "2025-01-22T10:30:00Z"
+    }
+  ]
+}
