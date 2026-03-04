@@ -17,6 +17,9 @@ export class TaskList {
     { id: 5, title: 'Update README', description: 'Document setup instructions', completed: true, priority: 'low', createdAt: '2025-01-19T08:00:00Z' },
   ]);
 
+  // Loading state for future HTTP integration
+  loading = signal(false);
+
   completedCount = computed(() => this.tasks().filter(t => t.completed).length);
 
   constructor() {
@@ -31,7 +34,6 @@ export class TaskList {
     );
   }
 
-  // Remove task from the list
   deleteTask(id: number): void {
     this.tasks.update(tasks => tasks.filter(t => t.id !== id));
   }
