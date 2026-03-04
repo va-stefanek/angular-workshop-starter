@@ -1,6 +1,8 @@
 import { Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { rxResource } from '@angular/core/rxjs-interop';
 import { TaskService } from '../services/task';
+import { Task } from '../models/task.model';
 
 @Component({
   selector: 'app-task-detail',
@@ -9,11 +11,16 @@ import { TaskService } from '../services/task';
   styleUrl: './task-detail.scss',
 })
 export class TaskDetail {
-  // Bound from route param via withComponentInputBinding()
   id = input.required<string>();
 
   private taskService = inject(TaskService);
 
-  // Derive the task from the id input signal
-  task = computed(() => this.taskService.getTask(Number(this.id())));
+  // Fetch task whenever id changes
+  taskResource = rxResource<Task, { id: number }>({
+    params: () => ({ id: Number(this.id()) }),
+    stream: ({ params }) => this.taskService.getTask(params.id),
+  });
+
+  task = computed(() => this.taskResource.value() ?? null);
+  loading = computed(() => this.taskResource.isLoading());
 }
