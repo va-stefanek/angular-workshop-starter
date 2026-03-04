@@ -1,15 +1,15 @@
 <div class="p-3 rounded border flex justify-between items-center"
   [class.bg-green-50]="task().completed">
   <div>
-    <!-- Title links to detail page -->
     <a [routerLink]="['/task', task().id]"
       class="font-medium hover:underline"
       [class.line-through]="task().completed">{{ task().title }}</a>
     @switch (task().priority) {
-      @case ('high') { <span class="ml-2 badge badge-high">high</span> }
-      @case ('medium') { <span class="ml-2 badge badge-medium">medium</span> }
-      @case ('low') { <span class="ml-2 badge badge-low">low</span> }
+      @case ('high') { <span class="ml-2 badge badge-high">{{ task().priority | priorityLabel }}</span> }
+      @case ('medium') { <span class="ml-2 badge badge-medium">{{ task().priority | priorityLabel }}</span> }
+      @case ('low') { <span class="ml-2 badge badge-low">{{ task().priority | priorityLabel }}</span> }
     }
+    <span class="ml-2 text-xs text-gray-400">{{ task().createdAt | date:'mediumDate' }}</span>
   </div>
   <div class="flex gap-2">
     <button class="btn text-sm px-2 py-1" (click)="toggled.emit(task().id)">
